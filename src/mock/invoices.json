@@ -1,0 +1,23 @@
+[
+  {
+    "number": "INV000101",
+    "client": "ACME Corp",
+    "date": "2025-08-20T12:00:00.000Z",
+    "status": "Paid",
+    "amount": 250
+  },
+  {
+    "number": "INV000102",
+    "client": "Beta LLC",
+    "date": "2025-08-21T12:00:00.000Z",
+    "status": "Unpaid",
+    "amount": 150
+  },
+  {
+    "number": "INV000103",
+    "client": "Gamma SA",
+    "date": "2025-08-22T12:00:00.000Z",
+    "status": "Paid",
+    "amount": 450.55
+  }
+]
